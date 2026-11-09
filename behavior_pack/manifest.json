@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Shared Python 2.7 addon framework for Allurix.",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "Allurix Framework Behavior",
+        "uuid": "1b9ca788-dede-4f25-8424-3e769aa0c4bd",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "dependencies": [
+        {
+            "uuid": "2b461a34-e2ec-45b3-8263-97578b46687e",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ],
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "c4137ac8-c6ab-4f8f-95c8-7d99372f63be",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}

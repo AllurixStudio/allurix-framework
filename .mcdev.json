@@ -1,0 +1,26 @@
+{
+    "game_executable_path": "D:/MCStudioDownload/game/MinecraftPE_Netease/3.10.0.448891/Minecraft.Windows.exe",
+    "isolated_session": true,
+    "included_mod_dirs": [
+        "./behavior_pack",
+        "./resource_pack"
+    ],
+    "world_name": "Allurix Framework Test",
+    "world_folder_name": "AllurixFrameworkTest",
+    "world_source_path": null,
+    "world_type": 2,
+    "game_mode": 1,
+    "enable_cheats": true,
+    "keep_inventory": true,
+    "do_weather_cycle": false,
+    "do_daylight_cycle": false,
+    "auto_join_game": true,
+    "include_debug_mod": true,
+    "auto_hot_reload_mods": false,
+    "user_name": "allurix_framework_test",
+    "mcp_server_config": {
+        "enabled": true,
+        "server_ip": "127.0.0.1",
+        "server_port": "19263-19272"
+    }
+}

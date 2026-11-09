@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Resources for Allurix Framework.",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "Allurix Framework Resources",
+        "uuid": "2b461a34-e2ec-45b3-8263-97578b46687e",
+        "version": [
+            0,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "e0377714-788c-4727-a9d4-8d2b0db4f802",
+            "version": [
+                0,
+                0,
+                1
+            ]
+        }
+    ]
+}
